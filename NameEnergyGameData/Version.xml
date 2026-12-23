@@ -1,27 +1,27 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <data>
 <!--版本對應-->	
-	<Version0  id="APPLE版本對應">2.7.0</Version0>
-	<Version1  id="GOOGLE版本對應">2.7.0</Version1>
+	<Version0  id="APPLE版本對應">2.8.0</Version0>
+	<Version1  id="GOOGLE版本對應">2.8.0</Version1>
 	<Version2  id="未使用版本對應">1.3.1</Version2>
 	<Version3  id="未使用版本對應">1.3.0</Version3>
 	<Version4  id="未使用版本對應">1.2.0</Version4>
 	<Version5  id="字庫版本對應">2026_5_18_0_47_48</Version5>
-	<Version6  id="資源版本對應">9</Version6>	<!--要放https://github.com/yunyun168/yunyun168.github.io/releases/-->	
-
+	<Version6  id="資源版本對應">14</Version6>	<!--要放https://github.com/yunyun168/yunyun168.github.io/releases/-->	
+	
 <!--URL-->	
-	<URL0  id="字庫表網址">https://yunyun168.github.io/AppCommonData/TextStrokeTable.txt</URL0>
+	<URL0  id="字庫表網址">https://download.yqgame.app/AppCommonData/TextStrokeTable.txt</URL0>
 	<URL1  id="Google網址">https://play.google.com/store/apps/details?id=air.tw.com.yunquegame.nameenergygame</URL1>
 	<URL2  id="Apple網址">https://apps.apple.com/app/id6605929369</URL2>
 	<URL3  id="隱私政策網址">https://yunquegongfang.webnode.tw/</URL3>
-	<URL4  id="回報網址">mailto:yunyunservice168@gmail.com?subject=問題回報</URL4>
+	<URL4  id="回報網址">support@yqgame.app</URL4>
 	<URL5  id="YouTube網址">https://www.youtube.com/channel/UCPumEerBsGyqmZ-JLH2475Q</URL5>
 	<URL6  id="Google工具網址">https://play.google.com/store/apps/details?id=air.tw.com.maxddd23.luckynameenergy</URL6>
 	<URL7  id="LINE貼圖">https://store.line.me/stickershop/author/4773774/zh-Hant</URL7>
 	<URL8  id="FB粉絲團">https://www.facebook.com/people/%E8%8A%B8%E9%9B%80%E5%B7%A5%E6%88%BF/61560479685553/</URL8>
-	<URL9  id="資源包網址">https://yunyun168.github.io/NameEnergyGameData/Resource/</URL9>
+	<URL9  id="最新資源包網址">https://download.yqgame.app/NameEnergyGame/Resource/</URL9>
 	<URL10 id="新資源包網址">https://github.com/yunyun168/yunyun168.github.io/releases/download/NameEnergyGameV</URL10>
-	<URL11 id="雙平台轉址網址">https://yunyun168.github.io/YunqueGame.html</URL11>
+	<URL11 id="雙平台轉址網址">https://yqgame.app/AutoChange</URL11>
 	<URL12 id="Thread網址">https://www.threads.com/@yunque168</URL12>
 
 <!--鎖定UI-->	
@@ -32,6 +32,9 @@
 	
 <!--Resource-->	
 	<Resource0  id="聲音資源包">GameSound.zip_4</Resource0>
-	<Resource1  id="角色資源包">RoleAction.zip_9</Resource1>
+	<Resource1  id="角色資源包">RoleAction.zip_14</Resource1>
+
+<!--商城-->	
+	<TopUpStore0  id="補單用">yq_a0=yq_a1=yq_a2=yq_a3=yq_a4=yq_a5=yq_c0=yq_c1=yq_c2=yq_c3=yq_c4</TopUpStore0>
 	
 </data>
